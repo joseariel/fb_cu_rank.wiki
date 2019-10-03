@@ -1,5 +1,5 @@
 ## intent:cancel_account
-  ## cancel
+  <> ## cancel
   - Close this account
   - I need to close an account
   - I need to close my account 
